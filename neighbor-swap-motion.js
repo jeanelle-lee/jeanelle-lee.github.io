@@ -98,10 +98,10 @@
   }
 
   playStory('.swap-plate', [
-    ['request', 1900, 'A student needs a drill to hang a shelf.'],
-    ['lend', 2000, 'At the café, a neighbor lends her one.'],
-    ['teach', 2400, 'In return, the student helps her start a video call.'],
-    ['stamp', 1100, 'One swap, one stamp on their card.']
+    ['request', 1450, 'A student needs a drill to hang a shelf.'],
+    ['lend', 1500, 'At the café, a neighbor lends her one.'],
+    ['teach', 1800, 'In return, the student helps her start a video call.'],
+    ['stamp', 850, 'One swap, one stamp on their card.']
   ]);
   playStory('.ride-plate', [
     ['booking', 1500, 'A student books a seat on her classmate’s route.'],

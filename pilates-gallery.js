@@ -26,7 +26,7 @@
     toggle.setAttribute('aria-label', playing ? 'Pause slideshow' : 'Play slideshow');
     counter.setAttribute('aria-live', playing ? 'off' : 'polite');
     if (playing && visible && !document.hidden) {
-      timer = setInterval(() => show(index + 1), 5000);
+      timer = setInterval(() => show(index + 1), 3000);
     }
   }
 
