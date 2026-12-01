@@ -689,7 +689,14 @@ html.ready:has(.binding:not(.opening-spread)) body{height:auto;min-height:100dvh
 .weekend-notes h2 { margin:0; font-style:italic; }
 .weekend-notes figure { min-width:0; }
 .weekend-notes img { display:block; width:100%; height:auto; object-fit:cover; border:1px solid #bbaa93; }
-.pilates-photo img { aspect-ratio:2.1; object-position:50% 57%; }
+.pilates-stage { display:grid; place-items:center; aspect-ratio:4/3; overflow:hidden; background:#f0e8dd; border:1px solid #bbaa93; touch-action:pan-y pinch-zoom; }
+.pilates-stage img { grid-area:1/1; width:100%; height:100%; min-height:0; object-fit:contain; border:0; }
+.pilates-stage img[hidden],.pilates-controls[hidden] { display:none; }
+.pilates-controls { display:flex; align-items:center; gap:.35rem; margin-top:.35rem; color:#514056; }
+.pilates-controls button { min-width:44px; min-height:44px; padding:.2rem .65rem; border:1px solid #beafba; border-radius:.3rem; background:#faf5f8; line-height:1; }
+.pilates-controls button:hover { background:#ece1ea; }
+.pilates-controls [data-play] { margin-left:auto; min-width:4rem; font-size:.9rem; }
+.pilates-count { min-width:3em; text-align:center; font-variant-numeric:tabular-nums; font-size:.9rem; }
 .weekend-pair { display:grid; grid-template-columns:1fr 1fr; align-items:start; gap:clamp(.7rem,2.8cqw,1.15rem); }
 .weekend-pair img { aspect-ratio:1.6; }
 .kitchen-photo img { object-position:50% 7%; }
@@ -714,4 +721,17 @@ html.ready:has(.binding:not(.opening-spread)) body{height:auto;min-height:100dvh
   .portrait-feature { gap:.8rem; }
   .portrait-feature p { font-size:1rem; }
   .study-notes p { display:grid; }
+}
+
+#pm-studio-plate .paper-inner { padding-inline:clamp(1rem,3.2cqw,2rem); }
+#pm-studio-plate .page-content { max-width:none; }
+#pm-studio-plate .studio-board { width:100%; gap:clamp(.4rem,1.1cqw,.65rem); padding:clamp(.35rem,1cqw,.55rem); }
+#pm-studio-plate .studio-case>svg { width:100%; height:auto; max-height:none; }
+#pm-studio-plate .studio-name { font-size:clamp(.96rem,2.3cqw,1.1rem); line-height:1.14; }
+#pm-studio-plate .studio-skill { font-size:clamp(.8rem,1.7cqw,.85rem); }
+#pm-studio-plate .swap-caption { font-size:.9rem; }
+.ready #pm-studio .display { font-size:clamp(2rem,6cqw,3.1rem); }
+.ready #pm-studio .intro { font-size:clamp(1rem,2.2cqw,1.08rem); }
+@media(max-width:540px) {
+  #pm-studio-plate .studio-board { grid-template-columns:1fr; gap:.75rem; padding:.45rem; }
 }
